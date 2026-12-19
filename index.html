@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webcore | Início</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="marca" href="index.html">Webcore</a>
+      <nav class="menu-principal" aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Webcore</a>
+        <a href="historia.html">História</a>
+        <a href="elementos.html">Elementos visuais</a>
+        <a href="cultura.html">Cultura e atividades</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="introducao" aria-labelledby="titulo-principal">
+        <h1 id="titulo-principal">Webcore</h1>
+        <div class="apresentacao">
+          <div class="texto-apresentacao">
+            <p>
+              <strong>Webcore</strong>, também chamado de
+              <strong>Internetcore</strong>, é uma estética da internet que
+              ganhou força entre o fim da década de 2010 e o início da década de
+              2020. Ela retoma imagens e sons da internet antiga,
+              aproximadamente de 1995 a 2005: gráficos pixelados, modelos 3D
+              simples, interfaces como as do Windows 95 e XP e sons de
+              tecnologias que caíram em desuso.
+            </p>
+            <p>
+              A estética combina referências nostálgicas — como GIFs, janelas de
+              navegador e caixas de erro — com composições surreais e oníricas.
+              Em vez de reproduzir páginas antigas exatamente, artistas remixam
+              esses elementos para criar ambientes digitais inesperados.
+            </p>
+          </div>
+          <img
+            class="imagem-apresentacao"
+            src="images/WebcoreAesthetic.webp"
+            alt="Colagem Webcore com uma janela inspirada no Windows XP e elementos de internet antiga."
+          />
+        </div>
+      </section>
+
+      <section class="painel-interativo" aria-labelledby="titulo-interacao">
+        <span class="etiqueta-painel">Painel interativo</span>
+        <div id="componente-interativo" class="componente-interativo">
+          <h2 id="titulo-interacao">Experimente as cores</h2>
+          <p>
+            Escolha um fundo para este painel. Você também pode destacar o texto
+            e restaurar a aparência inicial.
+          </p>
+          <div class="controles" aria-label="Controles de aparência do painel">
+            <label for="seletor-fundo">Cor de fundo</label>
+            <select id="seletor-fundo" name="seletor-fundo">
+              <option value="#fff0f5">Rosa claro</option>
+              <option value="#eef7ff">Azul claro</option>
+              <option value="#effbea">Verde claro</option>
+            </select>
+            <button id="botao-destaque" type="button">Destacar texto</button>
+            <button id="botao-restaurar" type="button">
+              Restaurar aparência
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Projeto escolar de Autoria Web · Tema: Webcore</p>
+      <nav aria-label="Navegação do rodapé">
+        <a href="historia.html">História</a>
+        <a href="elementos.html">Elementos visuais</a>
+        <a href="cultura.html">Cultura e atividades</a>
+      </nav>
+    </footer>
+  </body>
+</html>
